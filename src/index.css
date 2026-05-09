@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body { margin: 0; }
+
+/* Thin scrollbar — visible only on hover/scroll */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: transparent; border-radius: 3px; }
+:hover::-webkit-scrollbar-thumb,
+:active::-webkit-scrollbar-thumb,
+:focus-within::-webkit-scrollbar-thumb { background: #444; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
+
+/* Firefox */
+* { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+:hover { scrollbar-color: #444 transparent; }
+
+/* Markdown */
+.markdown-body p { margin: 0.25em 0; }
+.markdown-body ul, .markdown-body ol { padding-left: 1.5em; margin: 0.25em 0; }
+.markdown-body h1, .markdown-body h2, .markdown-body h3 { font-size: 1.1em; font-weight: 600; margin: 0.75em 0 0.25em; }
+.markdown-body blockquote { border-left: 2px solid #555; padding-left: 1em; margin: 0.5em 0; color: #999; }
+.markdown-body table { border-collapse: collapse; margin: 0.5em 0; }
+.markdown-body th, .markdown-body td { border: 1px solid #3d3d3d; padding: 6px 12px; text-align: left; }
+.markdown-body th { background: #2d2d2d; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn { animation: fadeIn 0.3s ease-out; }
+
+pre { background: #111; padding: 12px; border-radius: 8px; overflow-x: auto; margin: 8px 0; }
+code { background: #333; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+pre code { background: none; padding: 0; }
